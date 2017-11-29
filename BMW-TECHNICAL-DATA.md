@@ -1,0 +1,23 @@
+The Bosch Motronic Engine Management system is what controls the ignition, timing and emissions controls of the later-model 3-series cars.  As such, it can be considered the brain of the car.The ECU (Electronic Control Unit) will cause the engine to run poorly or to stop running altogether if it becomes damaged.In this tech article, we'll talk a little about the [bmw technische daten](https://motoreu.com/de/bmw) , DME, how to troubleshoot its problems, prevent damage to the unit, and repair or replace the unit.
+
+**Read the Codes**
+
+First, if you are having problems with your car, you should check to see if the computer is giving out any fault codes.  See the Pelican Technical Articles, Code Reading and OBD-II Diagnostics for more details.If the code readers are having trouble connecting to the unit, then you need to look further.
+
+**DME Relay**
+
+Many people have had problems with the relay that controls the DME computer itself. It's not uncommon for the main relay to have its contacts become corroded and fail to work 100% of the time.Even if the relay is intermittent, it might show up as the engine running rough, or stalling, or any other number of failures.One of the first steps I would take is to identify this relay (on E36 BMWs, it's relay number two, the white one, next to the fuel pump).Try swapping it out with a known good one if you have one, or swap it with another one on the board (like the one for the fog lamps).Try starting the car.If you see an improvement, then you might have found the problem.Start with the relay - it is the easiest and cheapest item to replace.
+
+**How exactly does the water get into the box? **
+
+The DME compartment is located right next to the intake plenum cowl for the heating and air conditioning system.This cowl is open to the enviroment, and thus will get rain water deposited into it.There are drains at the bottom designed to drain this rainwater.However, if the volume of water is too great, or the channels become clogged with leaves or other debris, this plenum will overflow directly into the DME compartment.If enough water fills this chamber, it may also leak into the passenger side foot well, although this often goes unnoticed, as the water will leak under the passenger floor mat.
+
+**Cracked Solder Joints**
+
+Some DMEs stop working for reasons that don't seem obvious (like being submerged in water).If you borrow a DME computer from a friend and your car works perfectly, then you have indeed isolated the problem to the DME circuit board.  It is possible to sometimes inspect and repair these units.The most common failure associated with old electronics units are cracked solder joints.Have you ever had a Walkman-type stereo that had a broken head phone plug?  If you wiggled the plug one way, you could hear, but if you let go of the plug it would stop working?  This is a symptom of a cracked solder joint, and it can occur in your DME as well.
+
+If you take a close look at your board, you may be able to spot a cracked solder joint.Some broken joints are not able to be seen with the naked eye though.You have a good shot at repairing these joints by simply reflowing the solder at large solder connections that seem like they may be attached to components that give off heat.The heat causes the crack to enlarge and then may separate, causing an intermittent failure.The same thing can happen if the DME is rattling or exposed to excess vibration.
+
+**DME Swapping**
+
+Finally, if you've tried all of the approaches outlined above, and your DME unit still doesn't work, then you will probably have to replace it.  A little known secret is that many of the DME units are exactly the same across different automotive manufacturers.  The only thing that is different is the programming chip contained within the unit.  If the DME unit is the same version of Motronic, has the same connector on the unit, and has a removable chip, then chances are it can be a good replacement for your failed unit.  This means that a $10 DME from a Volkswagen in a junk yard may work in place of the $650 one that a BMW used parts dealer wants to sell you.  A few customers have experimented with this by swapping BMW DME computers with the ones used on the Porsche 944 and 911, and they have experienced good results.  Some units won't work (it's a matter of trial and error), but many will.  The main thing to remember is that you have to have the same software version of Motronic, the connector must be the same, and you must swap the chip from your DME to the new one.
