@@ -8,7 +8,7 @@ First, if you are having problems with your car, you should check to see if the 
 
 Many people have had problems with the relay that controls the DME computer itself. It's not uncommon for the main relay to have its contacts become corroded and fail to work 100% of the time.Even if the relay is intermittent, it might show up as the engine running rough, or stalling, or any other number of failures.One of the first steps I would take is to identify this relay (on E36 BMWs, it's relay number two, the white one, next to the fuel pump).Try swapping it out with a known good one if you have one, or swap it with another one on the board (like the one for the fog lamps).Try starting the car.If you see an improvement, then you might have found the problem.Start with the relay - it is the easiest and cheapest item to replace.
 
-**How exactly does the water get into the box? **
+**How exactly does the water get into the box?**
 
 The DME compartment is located right next to the intake plenum cowl for the heating and air conditioning system.This cowl is open to the enviroment, and thus will get rain water deposited into it.There are drains at the bottom designed to drain this rainwater.However, if the volume of water is too great, or the channels become clogged with leaves or other debris, this plenum will overflow directly into the DME compartment.If enough water fills this chamber, it may also leak into the passenger side foot well, although this often goes unnoticed, as the water will leak under the passenger floor mat.
 
